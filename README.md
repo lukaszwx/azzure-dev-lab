@@ -1,11 +1,13 @@
-# GGMax Sales Kit
+# Azzure Dev Lab
 
-Ferramentas para melhorar anúncios, respostas e conversão de vendas.
+Laboratório com utilitário TypeScript, scripts PowerShell e notas de projeto.
 
-Conteúdo:
+O utilitário de status fica em `projects/Azzure-status`. A pasta `scripts` contém automações PowerShell. `projects/ggmax-sales-kit` reúne materiais comerciais, e `docs` contém notas de trabalho.
 
-- Templates
-- Respostas rápidas
-- Checklist
-- Estratégias
-- Precificação
+## Execução local
+
+```sh
+cd projects/Azzure-status
+npm ci
+npm run dev
+```
